@@ -202,17 +202,21 @@ async function recompress(obj,step){
   nd.set(N('Length'),PDFLib.PDFNumber.of(r.bytes.length));
   return PDFLib.PDFRawStream.of(nd,r.bytes);
 }
-async function smartPass(bytes,step,prog){
-  const doc=await PDFLib.PDFDocument.load(bytes,{updateMetadata:false});
+async function smartPass(bytes,step,prog,chk){
+  prog(0,'Reading file');await new Promise(r=>setTimeout(r,30));
+  const doc=await PDFLib.PDFDocument.load(bytes,{updateMetadata:false});chk();
   const ctx=doc.context,list=[];
   for(const [ref,obj] of ctx.enumerateIndirectObjects())
     if(obj instanceof PDFLib.PDFRawStream&&obj.dict.get(N('Subtype'))===N('Image'))list.push([ref,obj]);
-  let done=0,changed=0;
+  let done=0,changed=0,imgBytes=0;
+  for(const [,obj] of list)imgBytes+=obj.contents.length;
   for(const [ref,obj] of list){
+    chk();
     try{const r=await recompress(obj,step);if(r){ctx.assign(ref,r);changed++}}catch(e){}
-    prog(++done/list.length);
+    prog(++done/list.length,'Photo '+done+' of '+list.length);
   }
-  return {out:await doc.save({useObjectStreams:true}),changed};
+  prog(1,'Writing file, '+doc.getPageCount()+' pages');await new Promise(r=>setTimeout(r,30));
+  return {out:await doc.save({useObjectStreams:true}),changed,share:imgBytes/bytes.length,pages:doc.getPageCount()};
 }
 
 /* ---------- Flatten: render every page to a JPEG ---------- */
@@ -222,12 +226,12 @@ function loadPdfjs(){
   if(!pdfjsReady)pdfjsReady=loadScript(PDFJS+'pdf.min.js').then(()=>{pdfjsLib.GlobalWorkerOptions.workerSrc=PDFJS+'pdf.worker.min.js'});
   return pdfjsReady;
 }
-async function rasterPass(bytes,step,prog){
+async function rasterPass(bytes,step,prog,chk){
   await loadPdfjs();
   const src=await pdfjsLib.getDocument({data:bytes.slice(0)}).promise;
   const out=await PDFLib.PDFDocument.create();
   for(let p=1;p<=src.numPages;p++){
-    const page=await src.getPage(p),v1=page.getViewport({scale:1});
+    chk();const page=await src.getPage(p),v1=page.getViewport({scale:1});
     let s=step.dpi/72;const cap=14e6;if(v1.width*v1.height*s*s>cap)s=Math.sqrt(cap/(v1.width*v1.height));
     const vp=page.getViewport({scale:s}),c=document.createElement('canvas');
     c.width=Math.ceil(vp.width);c.height=Math.ceil(vp.height);
@@ -236,7 +240,7 @@ async function rasterPass(bytes,step,prog){
     const jb=new Uint8Array(await (await toJpeg(c,step.q)).arrayBuffer());c.width=c.height=0;
     const img=await out.embedJpg(jb);
     out.addPage([v1.width,v1.height]).drawImage(img,{x:0,y:0,width:v1.width,height:v1.height});
-    page.cleanup();prog(p/src.numPages);
+    page.cleanup();prog(p/src.numPages,'Page '+p+' of '+src.numPages);
   }
   await src.destroy();
   return out.save({useObjectStreams:true});
@@ -250,28 +254,34 @@ async function photoPass(file,step){
 
 /* ---------- Run one file ---------- */
 async function run(it){
-  const target=st.target?st.target*MB:0,fits=b=>!target||b<=target;
+  const lv=st.level,fl=st.flat;it.tgt=st.target;
+  const target=it.tgt?it.tgt*MB:0,fits=b=>!target||b<=target;
   const set=(t,p)=>{it.status=t;it.prog=p;paint(it)};
+  const chk=()=>{if(it.cancel)throw new Error('cancelled')};let info=null;
   const bytes=new Uint8Array(await it.file.arrayBuffer());
   it.orig=bytes.length;let best=null,how='';
   const keep=(b,m)=>{if(!best||b.length<best.length){best=b;how=m}};
   try{
     if(it.kind==='pdf'){
-      for(let k=st.level;k<LADDER.length;k++){
-        const r=await smartPass(bytes,LADDER[k],p=>set('Compressing photos inside · pass '+(k-st.level+1),p));
-        keep(r.out,'Text kept');
-        if(!r.changed||fits(r.out.length))break;
+      for(let k=lv;k<LADDER.length;k++){
+        const r=await smartPass(bytes,LADDER[k],(p,t)=>set('Pass '+(k-lv+1)+' · '+t,p),chk);
+        const prev=best?best.length:0;keep(r.out,'Text kept');info=r;
+        if(!r.changed||fits(r.out.length)||(prev&&r.out.length>prev*.95))break;
       }
-      if(st.flat&&best&&!fits(best.length)){
-        for(let k=Math.max(0,st.level-1);k<RASTER.length;k++){
-          const r=await rasterPass(bytes,RASTER[k],p=>set('Flattening pages · pass '+(k+1),p));
+      if(best&&!fits(best.length)){
+        if(info&&info.share<.4)it.why='This file is mostly text and drawings, not photos. Flattening would make it worse. Pick a larger limit.';
+        else if(info&&info.pages>300)it.why='Too many pages ('+info.pages+') to flatten on a phone. Pick a larger limit.';
+      }
+      if(fl&&!it.why&&best&&!fits(best.length)){
+        for(let k=Math.max(0,lv-1);k<RASTER.length;k++){
+          const r=await rasterPass(bytes,RASTER[k],(p,t)=>set('Flattening · pass '+(k+1)+' · '+t,p),chk);
           keep(r,'Pages flattened');
           if(fits(r.length))break;
         }
       }
     }else{
-      for(let k=st.level;k<LADDER.length;k++){
-        set('Compressing photo · pass '+(k-st.level+1),.5);
+      for(let k=lv;k<LADDER.length;k++){
+        chk();set('Compressing photo · pass '+(k-lv+1),.5);
         const r=await photoPass(it.file,LADDER[k]);keep(r,'Photo');
         if(fits(r.length))break;
       }
@@ -280,23 +290,23 @@ async function run(it){
     it.out=best;it.how=how;it.done=true;it.over=target&&best.length>target;
     it.status='';
   }catch(e){
-    it.err=/encrypt/i.test(String(e&&e.message))?'This PDF is password protected. Remove the password first.':'Could not read this file. '+(e&&e.message?e.message:'');
+    it.err=it.cancel?'Cancelled.':/encrypt/i.test(String(e&&e.message))?'This PDF is password protected. Remove the password first.':'Could not read this file. '+(e&&e.message?e.message:'');
   }
   paint(it);
 }
 
 /* ---------- UI ---------- */
 function card(it){
-  const scale=Math.max(it.orig||it.file.size,st.target*MB||0)*1.06;
+  const T=it.done?it.tgt:st.target,scale=Math.max(it.orig||it.file.size,T*MB||0)*1.06;
   const w=b=>(100*b/scale).toFixed(1)+'%';
   const pct=it.done?Math.round(100*(1-it.out.length/it.orig)):null;
-  const lim=st.target&&it.done?`<span class="lim" style="left:${w(st.target*MB)}" data-l="${st.target} MB"></span>`:'';
+  const lim=T&&it.done?`<span class="lim" style="left:${w(T*MB)}" data-l="${T} MB"></span>`:'';
   return `<div class="top"><span class="nm">${esc(it.file.name)}</span><span class="pct">${it.done?(pct>0?'−'+pct+'%':'0%'):''}</span></div>
   ${it.done?`<div class="gauge"><i class="t"></i><i class="o" style="width:${w(it.orig)}"></i><i class="r" style="width:${w(it.out.length)}"></i>${lim}</div>`:''}
   <div class="meta"><span class="sz">${it.done?fmt(it.orig)+' → <b style="color:var(--ink)">'+fmt(it.out.length)+'</b> · '+esc(it.how):esc(it.err||it.status||'Waiting')}</span>
-  ${it.done?`<button class="btn" data-save="${it.id}">Save</button>`:''}</div>
+  ${it.done?`<button class="btn" data-save="${it.id}">Save</button>`:(!it.err&&!it.cancel?`<button class="btn" data-stop="${it.id}" style="background:var(--track);color:var(--ink)">Cancel</button>`:'')}</div>
   ${!it.done&&!it.err?`<div class="bar"><b style="width:${Math.round((it.prog||0)*100)}%"></b></div>`:''}
-  ${it.over?'<div class="note">Still over the limit. Try Smallest, or turn on Flatten pages.</div>':''}
+  ${it.over?`<div class="note">${esc(it.why||'Still over the limit. Try Smallest, or turn on Flatten pages.')}</div>`:''}
   ${it.msg?`<div class="note">${esc(it.msg)}</div>`:''}`;
 }
 function paint(it){
@@ -318,7 +328,7 @@ function add(files){
   next();
 }
 async function next(){
-  if(busy)return;const it=items.find(i=>!i.done&&!i.err&&!i.started);if(!it)return;
+  if(busy)return;const it=items.find(i=>!i.done&&!i.err&&!i.started&&!i.cancel);if(!it)return;
   busy=true;it.started=true;
   try{await run(it)}finally{busy=false;next()}
 }
@@ -339,7 +349,10 @@ async function save(it){
   }
   paint(it);
 }
-$('#list').addEventListener('click',e=>{const b=e.target.closest('[data-save]');if(b){const it=items.find(i=>i.id===+b.dataset.save);if(it)save(it)}});
+$('#list').addEventListener('click',e=>{
+  const b=e.target.closest('[data-save]');if(b){const it=items.find(i=>i.id===+b.dataset.save);if(it)save(it)}
+  const s=e.target.closest('[data-stop]');if(s){const it=items.find(i=>i.id===+s.dataset.stop);if(it){it.cancel=true;if(!it.started)it.err='Cancelled.';it.status='Stopping…';paint(it)}}
+});
 $('#all').onclick=async()=>{for(const it of items.filter(i=>i.done))await save(it)};
 $('#pick').onchange=e=>{add([...e.target.files]);e.target.value=''};
 const drop=$('#drop');
