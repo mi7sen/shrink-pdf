@@ -1,0 +1,2058 @@
+{
+ "version": 1,
+ "plan": "1300 kcal · high protein plan",
+ "MEALS": {
+  "b": {
+   "n": "Breakfast",
+   "e": "☀️"
+  },
+  "l": {
+   "n": "Lunch",
+   "e": "🍛"
+  },
+  "d": {
+   "n": "Dinner",
+   "e": "🌙"
+  },
+  "s": {
+   "n": "Snack",
+   "e": "🍓"
+  }
+ },
+ "TAGS": [
+  [
+   "all",
+   "All",
+   "🍽️"
+  ],
+  [
+   "c",
+   "Chicken",
+   "🍗"
+  ],
+  [
+   "m",
+   "Meat",
+   "🥩"
+  ],
+  [
+   "f",
+   "Seafood",
+   "🐟"
+  ],
+  [
+   "e",
+   "Eggs",
+   "🍳"
+  ],
+  [
+   "d",
+   "Cheese",
+   "🧀"
+  ],
+  [
+   "s",
+   "Sweet",
+   "🍯"
+  ],
+  [
+   "b",
+   "Sandwich",
+   "🥪"
+  ],
+  [
+   "q",
+   "Quick",
+   "⚡"
+  ],
+  [
+   "v",
+   "Light & Veg",
+   "🥗"
+  ]
+ ],
+ "EMO": {
+  "c": "🍗",
+  "m": "🥩",
+  "f": "🐟",
+  "e": "🍳",
+  "d": "🧀",
+  "s": "🍯",
+  "b": "🥪",
+  "q": "⚡",
+  "v": "🥗"
+ },
+ "RULES": {
+  "b": [
+   "Choose ONE breakfast option.",
+   "A second breakfast option replaces lunch or dinner.",
+   "Cook with spray only. No oil or butter unless noted.",
+   "Add as many veggies as you like.",
+   "2 toast or 1 Lebanese bread can be swapped for 1 large sourdough slice. If the meal says protein bread, keep protein bread."
+  ],
+  "l": [
+   "Choose ONE lunch option.",
+   "Portion plate: 130–150 g cooked protein + 100 g cooked carbs.",
+   "No scale: 5 tbsp carbs (4 tbsp for harees, jareesh, tashreeba, qaboos, marqooq) and 1½ chicken breasts or 4 pieces of meat.",
+   "Broth (no potato), molokhia and daqoos are allowed. Add unlimited veggies.",
+   "Faster fat loss: swap half the carbs for veggies."
+  ],
+  "d": [
+   "Choose ONE dinner option.",
+   "Portion plate: 130–150 g cooked protein + unlimited veggies, no carbs.",
+   "Lean mince must be 95% lean.",
+   "Faster fat loss: skip lunch and have dinner menu twice, mainly when steps are under 7,500.",
+   "Low-calorie sauces and spices are allowed."
+  ],
+  "s": [
+   "1 snack per day, max 250 kcal.",
+   "You can combine two options at half portions (e.g. 1 banana + 3 dates).",
+   "Very hungry? Pick high-volume snacks: watermelon, berries, Petra ice cream.",
+   "Desserts only after a meal, and only when already full.",
+   "Dessert from a shared dish: max 3 teaspoons, counts as the snack."
+  ]
+ },
+ "D": [
+  {
+   "m": "b",
+   "s": "Egg-Based",
+   "n": "Eggs Cottage Cheese Sandwich",
+   "i": "1 protein bread + 50 g low-fat cottage cheese (or light mozzarella / halloumi / feta) + 50 g turkey (2 slices) + 1 egg",
+   "k": 350,
+   "p": 37,
+   "c": 17,
+   "f": 14,
+   "t": "edb",
+   "img": "eggsand"
+  },
+  {
+   "m": "b",
+   "s": "Egg-Based",
+   "n": "Eggs & Cheese Toast",
+   "i": "3 whole eggs + Lebanese bread or 2 toast + veggies",
+   "k": 379,
+   "p": 26,
+   "c": 35,
+   "f": 15,
+   "t": "eb",
+   "x": "To add 50 g low-fat mozzarella (or cottage, feta, halloumi), use 2 egg whites + 1 whole egg instead of 3 eggs.",
+   "img": "eggtoast"
+  },
+  {
+   "m": "b",
+   "s": "Egg-Based",
+   "n": "Eggs Labneh Sandwich",
+   "i": "1 protein bread + 40 g labneh (KDD, Chtoura or Balade only) + 2 eggs + veggies",
+   "k": 383,
+   "p": 34,
+   "c": 15,
+   "f": 20,
+   "t": "edb",
+   "img": "eggsand"
+  },
+  {
+   "m": "b",
+   "s": "Egg-Based",
+   "n": "Avocado Egg Turkey Toast",
+   "i": "2 toast + 50 g avocado + 2 eggs + 26 g turkey (1 slice)",
+   "k": 394,
+   "p": 29,
+   "c": 27,
+   "f": 19,
+   "t": "eb",
+   "img": "avoegg"
+  },
+  {
+   "m": "b",
+   "s": "Egg-Based",
+   "n": "Beans with Eggs",
+   "i": "1 can Heinz beans (no added sugar) + 2 eggs or 1 protein toast",
+   "k": 343,
+   "p": 25,
+   "c": 44,
+   "f": 3.5,
+   "t": "ev",
+   "img": "eggtoast"
+  },
+  {
+   "m": "b",
+   "s": "Egg-Based",
+   "n": "Eggs Chapati",
+   "i": "1 chapati + 2 eggs + 1 slice light gouda + veggies",
+   "k": 352,
+   "p": 26,
+   "c": 30,
+   "f": 14,
+   "t": "eb",
+   "img": "omelette"
+  },
+  {
+   "m": "b",
+   "s": "Egg-Based",
+   "n": "Turkish Eggs",
+   "i": "1 protein toast + 2 eggs + sauce: 120 g fat-free Greek yogurt + 30 g low-fat feta + 1 tbsp dill + 1 tbsp coriander + lemon",
+   "k": 328,
+   "p": 34,
+   "c": 13,
+   "f": 15,
+   "t": "ed",
+   "img": "turkeggs"
+  },
+  {
+   "m": "b",
+   "s": "Egg-Based",
+   "n": "Turkey Egg Cheese Sandwich",
+   "i": "2 protein toast + 50 g turkey (2 slices) + 1 slice low-fat gouda + 1 egg + 15 g low-fat mayo + veggies",
+   "k": 363,
+   "p": 34,
+   "c": 16,
+   "f": 18,
+   "t": "eb",
+   "img": "eggsand"
+  },
+  {
+   "m": "b",
+   "s": "Egg-Based",
+   "n": "Egg McMuffin",
+   "i": "1 English muffin + 2 eggs + 1 slice light gouda + veggies",
+   "k": 352,
+   "p": 26,
+   "c": 30,
+   "f": 14,
+   "t": "ebq",
+   "img": "eggtoast"
+  },
+  {
+   "m": "b",
+   "s": "Egg-Based",
+   "n": "Club Sandwich",
+   "i": "3 slices protein toast + 25 g turkey (1 slice) + 1 slice low-fat gouda + 2 egg whites + 15 g low-fat mayo + 15 g BBQ sauce + veggies",
+   "k": 389,
+   "p": 38,
+   "c": 24,
+   "f": 15,
+   "t": "eb",
+   "img": "sandwich"
+  },
+  {
+   "m": "b",
+   "s": "Egg-Based",
+   "n": "Eggs with Veal Bacon",
+   "i": "3 eggs + 50 g veal or turkey bacon + veggies",
+   "k": 356,
+   "p": 28,
+   "c": 2,
+   "f": 26,
+   "t": "em",
+   "img": "eggtoast"
+  },
+  {
+   "m": "b",
+   "s": "Egg-Based",
+   "n": "Loaded Cheese Omelette",
+   "i": "3 eggs + 2 slices light gouda + veggies",
+   "k": 356,
+   "p": 35,
+   "c": 5,
+   "f": 21,
+   "t": "ed",
+   "img": "omelette"
+  },
+  {
+   "m": "b",
+   "s": "Egg-Based",
+   "n": "French Toast with Egg & Za'atar",
+   "i": "2 protein toast dipped in 2 egg whites, cooked on a non-stick pan + 1 egg on top + za'atar + 10 g pomegranate molasses",
+   "k": 335,
+   "p": 31,
+   "c": 23,
+   "f": 13,
+   "t": "eb",
+   "img": "frtoast"
+  },
+  {
+   "m": "b",
+   "s": "Sandwiches & Wraps",
+   "n": "Hummus Za'atar Bagel",
+   "i": "1 Goodly protein bagel + 40 g Almarai hummus + sumac + za'atar",
+   "k": 311,
+   "p": 26,
+   "c": 38,
+   "f": 7,
+   "t": "bv",
+   "img": "bagel"
+  },
+  {
+   "m": "b",
+   "s": "Sandwiches & Wraps",
+   "n": "Asal & Qaimar",
+   "i": "1 Goodly protein bagel (halved) + 70 g light cottage cheese + 10 g honey",
+   "k": 301,
+   "p": 29,
+   "c": 28,
+   "f": 4,
+   "t": "sdb",
+   "img": "bagel"
+  },
+  {
+   "m": "b",
+   "s": "Sandwiches & Wraps",
+   "n": "Pizza Bagel",
+   "i": "1 Goodly protein bagel + 50 g melted light mozzarella (or 2 slices light gouda) + 2 tbsp marinara",
+   "k": 335,
+   "p": 35,
+   "c": 33,
+   "f": 7,
+   "t": "db",
+   "img": "bagel"
+  },
+  {
+   "m": "b",
+   "s": "Sandwiches & Wraps",
+   "n": "Protein Bagel with Peanut Butter & Jam",
+   "i": "1 Goodly protein bagel + 15 g peanut butter + 2 tbsp jam",
+   "k": 409,
+   "p": 26,
+   "c": 59,
+   "f": 8,
+   "t": "sb",
+   "img": "pbj"
+  },
+  {
+   "m": "b",
+   "s": "Sandwiches & Wraps",
+   "n": "Light Gouda Jam Sandwich",
+   "i": "2 slices protein toast + 2 slices light gouda (or 4 tbsp low-fat cottage) + 2 tbsp jam",
+   "k": 371,
+   "p": 28,
+   "c": 37,
+   "f": 11,
+   "t": "sdb",
+   "img": "pbj"
+  },
+  {
+   "m": "b",
+   "s": "Sandwiches & Wraps",
+   "n": "Turkey Hummus Sandwich",
+   "i": "1 protein bread + 30 g hummus (no added oil) + 60 g turkey (or 2 egg whites, or 2 tbsp low-fat cottage) + veggies",
+   "k": 375,
+   "p": 36,
+   "c": 23,
+   "f": 15,
+   "t": "b",
+   "img": "sandwich"
+  },
+  {
+   "m": "b",
+   "s": "Sandwiches & Wraps",
+   "n": "Turkey Cheese Sandwich",
+   "i": "2 slices toast + 60 g turkey (or 2 egg whites, or 2 tbsp low-fat cottage) + 1 low-fat cheese slice + 15 g low-fat mayo + veggies",
+   "k": 390,
+   "p": 35,
+   "c": 30,
+   "f": 15,
+   "t": "db",
+   "img": "sandwich"
+  },
+  {
+   "m": "b",
+   "s": "Sandwiches & Wraps",
+   "n": "Tuna Protein Sandwich",
+   "i": "2 slices toast + 1 can tuna in water + 15 g light mayo + 1 tbsp BBQ sauce + 1 low-fat cheese slice + veggies",
+   "k": 362,
+   "p": 42,
+   "c": 31,
+   "f": 9,
+   "t": "fb",
+   "img": "sandwich"
+  },
+  {
+   "m": "b",
+   "s": "Sandwiches & Wraps",
+   "n": "Kashkha Sandwich",
+   "i": "2 slices toast + 60 g Brie or Philadelphia light + 1 turkey slice (or 1 egg white, or 1 tbsp cottage) + 5 g honey + veggies",
+   "k": 377,
+   "p": 25,
+   "c": 36,
+   "f": 15,
+   "t": "db",
+   "img": "sandwich"
+  },
+  {
+   "m": "b",
+   "s": "Sandwiches & Wraps",
+   "n": "Avocado Halloumi Turkey Sandwich",
+   "i": "2 protein toast + 50 g low-fat halloumi + 50 g avocado + 1 turkey slice (or 1 egg white, or 1 tbsp cottage) + 5 g honey",
+   "k": 379,
+   "p": 32,
+   "c": 25,
+   "f": 17,
+   "t": "dbs",
+   "img": "avoegg"
+  },
+  {
+   "m": "b",
+   "s": "Sandwiches & Wraps",
+   "n": "Mozzarella Sandwich (no protein bread)",
+   "i": "Lebanese bread or 2 toast + 100 g light mozzarella + oregano + veggies",
+   "k": 377,
+   "p": 31,
+   "c": 29,
+   "f": 15,
+   "t": "db",
+   "img": "sandwich"
+  },
+  {
+   "m": "b",
+   "s": "Sandwiches & Wraps",
+   "n": "Falafel Protein Sandwich",
+   "i": "1 protein bread + 50 g falafel + 20 g hummus + veggies",
+   "k": 412,
+   "p": 24,
+   "c": 16,
+   "f": 21,
+   "t": "bv",
+   "img": "falafel"
+  },
+  {
+   "m": "b",
+   "s": "Sandwiches & Wraps",
+   "n": "Smoked Salmon & Cream Cheese Toast",
+   "i": "2 toast + 80 g smoked salmon (or turkey, pepperoni, pastrami) + 30 g Philadelphia light",
+   "k": 340,
+   "p": 24,
+   "c": 41,
+   "f": 7,
+   "t": "fb",
+   "img": "salmon"
+  },
+  {
+   "m": "b",
+   "s": "Sandwiches & Wraps",
+   "n": "Foul or Chickpeas with Protein Toast",
+   "i": "200 g (½ can) foul or chickpeas, no added oil + 2 protein toast or 1 protein wrap + veggies + lemon + cumin",
+   "k": 338,
+   "p": 28,
+   "c": 57,
+   "f": 5,
+   "t": "bv",
+   "img": "legumes"
+  },
+  {
+   "m": "b",
+   "s": "Sandwiches & Wraps",
+   "n": "Roast Beef & Swiss Sandwich",
+   "i": "2 protein toast + 1 slice Swiss cheese (or gouda, or 2 tbsp low-fat cottage) + 100 g roast beef (or turkey) + veggies + 2 tbsp mustard + pickles",
+   "k": 378,
+   "p": 29,
+   "c": 15,
+   "f": 22,
+   "t": "mb",
+   "img": "sandwich"
+  },
+  {
+   "m": "b",
+   "s": "Sandwiches & Wraps",
+   "n": "Halloumi & Hummus Toast",
+   "i": "2 slices protein toast (or 1 protein wrap) + 30 g hummus (no oil) + 60 g light halloumi (or light feta / mozzarella / cottage) + veggies",
+   "k": 365,
+   "p": 29,
+   "c": 18,
+   "f": 20,
+   "t": "db",
+   "img": "labneh"
+  },
+  {
+   "m": "b",
+   "s": "Sandwiches & Wraps",
+   "n": "Honey & Pistachio Wrap",
+   "i": "1 protein wrap (or 2 protein toast) + 60 g low-fat cottage cheese + 15 g pistachio + 15 g honey",
+   "k": 385,
+   "p": 27,
+   "c": 38,
+   "f": 18,
+   "t": "sdb",
+   "img": "pbj"
+  },
+  {
+   "m": "b",
+   "s": "Sandwiches & Wraps",
+   "n": "Nano Bread with Jam & Butter",
+   "i": "Nano protein bread + 30 g jam + 20 g butter (or 25 g light butter) + on the side: ½ scoop protein with water or 3 egg whites",
+   "k": 410,
+   "p": 22,
+   "c": 36,
+   "f": 22,
+   "t": "sb",
+   "img": "pbj"
+  },
+  {
+   "m": "b",
+   "s": "Sandwiches & Wraps",
+   "n": "Pastrami Swiss Sandwich",
+   "i": "1 potato/burger bun or 1 sourdough slice (bread under 160 kcal) + 90 g pastrami (or turkey, roast beef, cold cuts) + 1 slice Swiss (or light gouda) + 1–2 tbsp mustard or Dijon + veggies",
+   "k": 384,
+   "p": 35,
+   "c": 28,
+   "f": 15,
+   "t": "mb",
+   "img": "sandwich"
+  },
+  {
+   "m": "b",
+   "s": "Sandwiches & Wraps",
+   "n": "Loaded Halloumi Sandwich",
+   "i": "2 slices protein toast + 100 g low-fat halloumi + veggies",
+   "k": 395,
+   "p": 36,
+   "c": 12,
+   "f": 22,
+   "t": "db",
+   "img": "sandwich"
+  },
+  {
+   "m": "b",
+   "s": "Sandwiches & Wraps",
+   "n": "Labneh Za'atar Tannour Wrap",
+   "i": "¾ tannour bread + 100 g low-fat labneh (Chtoura, KDD, Balade) + za'atar (no oil) + veggies",
+   "k": 388,
+   "p": 24,
+   "c": 72,
+   "f": 6,
+   "t": "db",
+   "x": "Once a week only.",
+   "img": "labneh"
+  },
+  {
+   "m": "b",
+   "s": "Fast / On-the-Go",
+   "n": "Protein Cereal with Milk",
+   "i": "30 g cornflakes + 1 Nada protein milk (plain or vanilla)",
+   "k": 408,
+   "p": 29,
+   "c": 38,
+   "f": 2,
+   "t": "qs",
+   "img": "cereal"
+  },
+  {
+   "m": "b",
+   "s": "Fast / On-the-Go",
+   "n": "Protein Balls with Greek Yogurt",
+   "i": "1–1½ small 0% Greek yogurt (160–240 g) + 3 protein balls (any café)",
+   "k": 324,
+   "p": 27,
+   "c": 27,
+   "f": 14,
+   "t": "qsd",
+   "img": "yogurt"
+  },
+  {
+   "m": "b",
+   "s": "Fast / On-the-Go",
+   "n": "Protein Laban with Dates",
+   "i": "1 Nada protein plain laban + 3 dates",
+   "k": 358,
+   "p": 31,
+   "c": 42,
+   "f": 7,
+   "t": "qs",
+   "x": "With protein milk instead of laban: 1 date only.",
+   "img": "yogurt"
+  },
+  {
+   "m": "b",
+   "s": "Fast / On-the-Go",
+   "n": "Ash / Harees / Jareesh",
+   "i": "1 can ash, harees, jareesh, lentil soup or chickpeas",
+   "k": 400,
+   "p": 0,
+   "c": 0,
+   "f": 0,
+   "t": "qv",
+   "x": "Once a week only.",
+   "img": "soup"
+  },
+  {
+   "m": "b",
+   "s": "Fast / On-the-Go",
+   "n": "Protein Chips with Labneh",
+   "i": "Protein chips (Quest, Prolife…) + 100 g KDD or Chtoura labneh (or low-fat Greek yogurt / cottage)",
+   "k": 357,
+   "p": 31,
+   "c": 41,
+   "f": 14,
+   "t": "qd",
+   "img": "labneh"
+  },
+  {
+   "m": "b",
+   "s": "Fast / On-the-Go",
+   "n": "Za'atar Protein Crackers with Labneh",
+   "i": "55 g KDD za'atar protein crackers + 100 g low-fat labneh (KDD or Chtoura)",
+   "k": 358,
+   "p": 31,
+   "c": 25,
+   "f": 15,
+   "t": "qd",
+   "img": "labneh"
+  },
+  {
+   "m": "b",
+   "s": "Fast / On-the-Go",
+   "n": "Protein Pancake with Drink",
+   "i": "Bite & More protein pancake (or any protein snack under 200 kcal) + any protein drink",
+   "k": 334,
+   "p": 40,
+   "c": 24,
+   "f": 10,
+   "t": "qs",
+   "img": "pancake"
+  },
+  {
+   "m": "b",
+   "s": "Protein Sweets",
+   "n": "Greek Yogurt, Granola & Honey",
+   "i": "2 small 0% Greek yogurts (320 g) + 30 g granola + 10 g honey",
+   "k": 393,
+   "p": 28,
+   "c": 45,
+   "f": 13,
+   "t": "sdq",
+   "img": "yogurt"
+  },
+  {
+   "m": "b",
+   "s": "Protein Sweets",
+   "n": "Greek Yogurt, Honey & Digestive",
+   "i": "2 small 0% Greek yogurts + 2 light digestive biscuits + 15 g honey",
+   "k": 379,
+   "p": 34,
+   "c": 46,
+   "f": 5,
+   "t": "sdq",
+   "img": "yogurt"
+  },
+  {
+   "m": "b",
+   "s": "Protein Sweets",
+   "n": "Lotus / Nutella / Ovomaltine Toast",
+   "i": "3 protein toast + 30 g Lotus or 30 g Nutella or 35 g Ovomaltine + strawberries",
+   "k": 393,
+   "p": 21,
+   "c": 37,
+   "f": 17,
+   "t": "sb",
+   "o": {
+    "Spread": [
+     "Lotus",
+     "Nutella",
+     "Ovomaltine"
+    ]
+   },
+   "img": "pbj"
+  },
+  {
+   "m": "b",
+   "s": "Protein Sweets",
+   "n": "Overnight Oats – PB & Berries",
+   "i": "40 g oats + 1 scoop protein + 130 g unsweetened almond milk (fridge overnight) + 15 g peanut butter + 30 g berries",
+   "k": 376,
+   "p": 34,
+   "c": 27,
+   "f": 13,
+   "t": "s",
+   "img": "oats"
+  },
+  {
+   "m": "b",
+   "s": "Protein Sweets",
+   "n": "Overnight Oats – No Protein Powder",
+   "i": "35 g oats + 80 g 0% Greek yogurt + 165 g Nada protein milk + 15 g honey + 5 g chia seeds (fridge overnight) + handful of berries",
+   "k": 376,
+   "p": 34,
+   "c": 27,
+   "f": 13,
+   "t": "s",
+   "img": "oats"
+  },
+  {
+   "m": "b",
+   "s": "Protein Sweets",
+   "n": "Overnight Oats – Lotus",
+   "i": "35 g oats + 120 g unsweetened almond milk + 1 scoop ISO protein (fridge overnight) + 15 g Lotus spread + 10 g crushed Lotus biscuit",
+   "k": 403,
+   "p": 30,
+   "c": 38,
+   "f": 12,
+   "t": "s",
+   "img": "oats"
+  },
+  {
+   "m": "b",
+   "s": "Protein Sweets",
+   "n": "Protein French Toast",
+   "i": "2 protein toast soaked in 100 g Almarai drinking Greek yogurt, pan-seared + 5 g honey + 50 g berries + 25 g peanut butter",
+   "k": 417,
+   "p": 28,
+   "c": 31,
+   "f": 20,
+   "t": "sb",
+   "img": "frtoast"
+  },
+  {
+   "m": "b",
+   "s": "Protein Sweets",
+   "n": "Homemade Protein Pancake (Cottage)",
+   "i": "With powder: 25 g flour or oat flour + 120 g low-fat cottage + 1 egg + 20 g ISO whey + Optional: 50 g berries",
+   "k": 412,
+   "p": 34,
+   "c": 45,
+   "f": 10,
+   "t": "se",
+   "x": "Without powder: 47 g flour + 188 g low-fat cottage + 1 egg + 2–3 g stevia. Blend smooth, cook on a non-stick pan.",
+   "o": {
+    "Version": [
+     "With protein powder",
+     "Without protein powder"
+    ]
+   },
+   "img": "pancake"
+  },
+  {
+   "m": "b",
+   "s": "Protein Sweets",
+   "n": "Nano Protein Pancake",
+   "i": "50 g Nano pancake mix + 150 ml water (low heat) + 15 g peanut butter + 50 g berries",
+   "k": 300,
+   "p": 30,
+   "c": 37,
+   "f": 3,
+   "t": "sq",
+   "img": "pancake"
+  },
+  {
+   "m": "b",
+   "s": "Protein Sweets",
+   "n": "French Toast with Cheese & Za'atar",
+   "i": "2 protein toast dipped in 2 egg whites, non-stick pan + 40 g low-fat mozzarella + za'atar + 10 g pomegranate molasses",
+   "k": 335,
+   "p": 31,
+   "c": 23,
+   "f": 13,
+   "t": "deb",
+   "img": "frtoast"
+  },
+  {
+   "m": "b",
+   "s": "Protein Sweets",
+   "n": "Chocolate Banana Protein Cream",
+   "i": "1 mashed banana + 220 g low-fat cottage (or 0% Greek yogurt) + 5 g unsweetened cocoa + 1 tsp stevia + 10 g peanut butter drizzle",
+   "k": 387,
+   "p": 31,
+   "c": 45,
+   "f": 12,
+   "t": "sd",
+   "img": "smoothie"
+  },
+  {
+   "m": "b",
+   "s": "Protein Sweets",
+   "n": "Smoothie Bowl",
+   "i": "150 g frozen berries + 1 frozen banana + 1 scoop protein + a few tbsp unsweetened almond milk + 5 g granola + 5 g honey",
+   "k": 384,
+   "p": 30,
+   "c": 54,
+   "f": 8,
+   "t": "s",
+   "img": "smoothie"
+  },
+  {
+   "m": "l",
+   "s": "Portion Plate",
+   "n": "Build a Plate: Protein + Carb",
+   "i": "130–150 g cooked protein + 100 g cooked carbs + unlimited veggies",
+   "k": "~400",
+   "t": "cmf",
+   "x": "No oil or ghee in the carbs (cinnamon is fine). For more fat loss: 50 g carbs + 50 g veggies.",
+   "o": {
+    "Protein": [
+     "Chicken breast",
+     "Steak / lean beef",
+     "Lean minced meat",
+     "Shrimp",
+     "Tuna",
+     "Fish"
+    ],
+    "Carb": [
+     "Rice",
+     "Potatoes",
+     "Pasta",
+     "Jareesh",
+     "Harees",
+     "Tashreeba",
+     "Qaboos",
+     "Marqooq",
+     "Bulgur",
+     "Freekeh"
+    ]
+   },
+   "img": "riceplate"
+  },
+  {
+   "m": "l",
+   "s": "Option Meals",
+   "n": "Protein Burger",
+   "i": "1 burger bun + 1 lean beef or chicken patty (~100 g) + 1 low-fat cheese slice + ketchup & mustard + veggies",
+   "k": 340,
+   "p": 31,
+   "c": 44,
+   "f": 7,
+   "t": "mcb",
+   "o": {
+    "Patty": [
+     "Beef",
+     "Chicken"
+    ]
+   },
+   "img": "burger"
+  },
+  {
+   "m": "l",
+   "s": "Option Meals",
+   "n": "Pasta, Tomato Sauce & Chicken/Shrimp",
+   "i": "100 g cooked pasta + 100 g grilled chicken breast or shrimp + 50 g tomato sauce + veggies",
+   "k": 340,
+   "p": 31,
+   "c": 44,
+   "f": 7,
+   "t": "cf",
+   "o": {
+    "Protein": [
+     "Chicken",
+     "Shrimp"
+    ]
+   },
+   "img": "pasta"
+  },
+  {
+   "m": "l",
+   "s": "Option Meals",
+   "n": "Protein Shawarma",
+   "i": "Lebanese bread + 100 g grilled chicken breast or steak + 15 g hummus or 30 g mutabbal + veggies",
+   "k": 340,
+   "p": 31,
+   "c": 44,
+   "f": 7,
+   "t": "cmb",
+   "o": {
+    "Protein": [
+     "Chicken",
+     "Steak"
+    ],
+    "Sauce": [
+     "Hummus",
+     "Mutabbal"
+    ]
+   },
+   "img": "shawarma"
+  },
+  {
+   "m": "l",
+   "s": "Option Meals",
+   "n": "Protein Pizza",
+   "i": "1 Kuwait Flour Mills protein bread or 2 Modern Bakery protein bread + 70 g low-fat mozzarella + 2 tbsp tomato sauce + veggies",
+   "k": 340,
+   "p": 31,
+   "c": 44,
+   "f": 7,
+   "t": "db",
+   "img": "pizza"
+  },
+  {
+   "m": "l",
+   "s": "Option Meals",
+   "n": "Pizza (no protein bread)",
+   "i": "100 g low-fat mozzarella + 2 toast or 1 Lebanese bread + 2 tbsp marinara + pizza spices + veggies",
+   "k": 393,
+   "p": 31,
+   "c": 31.5,
+   "f": 16,
+   "t": "db",
+   "img": "pizza"
+  },
+  {
+   "m": "l",
+   "s": "Option Meals",
+   "n": "Hummus with Meat",
+   "i": "100 g cooked lean minced beef + Lebanese bread or 2 toast + 20 g hummus or 40 g mutabbal + veggies",
+   "k": 340,
+   "p": 31,
+   "c": 44,
+   "f": 7,
+   "t": "mb",
+   "img": "labneh"
+  },
+  {
+   "m": "l",
+   "s": "Option Meals",
+   "n": "Crispy Homemade Chicken",
+   "i": "200 g chicken breast strips + 1 beaten egg + 30 g panko + ketchup or mustard (unlimited)",
+   "k": 340,
+   "p": 31,
+   "c": 44,
+   "f": 7,
+   "t": "c",
+   "x": "Dip in egg, coat in panko. Air fryer or oven at 200°C for 10–15 min, flip halfway.",
+   "img": "tenders"
+  },
+  {
+   "m": "l",
+   "s": "Option Meals",
+   "n": "Crispy Chicken Sandwich",
+   "i": "½ portion homemade crispy chicken + low-fat cheese + burger bun + ketchup/mustard + veggies",
+   "k": 340,
+   "p": 31,
+   "c": 44,
+   "f": 7,
+   "t": "cb",
+   "img": "burger"
+  },
+  {
+   "m": "l",
+   "s": "Option Meals",
+   "n": "Breaded Chicken / Shrimp / Steak",
+   "i": "250 g lean breaded protein from the butcher + side salad",
+   "k": 415,
+   "p": 45,
+   "c": 28,
+   "f": 18,
+   "t": "cfm",
+   "x": "No Americana or pre-fried frozen products. Coat raw in breadcrumbs, then oven or air fryer.",
+   "o": {
+    "Protein": [
+     "Chicken",
+     "Shrimp",
+     "Steak"
+    ]
+   },
+   "img": "tenders"
+  },
+  {
+   "m": "l",
+   "s": "Option Meals",
+   "n": "Turkish Pasta with Chicken",
+   "i": "100 g cooked chicken breast + 80 g cooked pasta + sauce: 120 g low-fat Greek yogurt + 40 g low-fat feta + dill + coriander + lemon",
+   "k": 415,
+   "p": 45,
+   "c": 28,
+   "f": 18,
+   "t": "c",
+   "img": "pasta"
+  },
+  {
+   "m": "l",
+   "s": "Option Meals",
+   "n": "Stuffed Zucchini + Chicken",
+   "i": "1½ large zucchini stuffed with rice + 1–1½ cooked chicken breasts",
+   "k": 415,
+   "p": 45,
+   "c": 28,
+   "f": 18,
+   "t": "cv",
+   "img": "zucchini"
+  },
+  {
+   "m": "l",
+   "s": "Option Meals",
+   "n": "Buffalo Wings",
+   "i": "180 g wings + unlimited buffalo sauce + spices, air fryer or oven",
+   "k": 400,
+   "p": 33,
+   "c": 0,
+   "f": 29,
+   "t": "c",
+   "img": "wings"
+  },
+  {
+   "m": "l",
+   "s": "Option Meals",
+   "n": "Chicken, Avocado & Rice",
+   "i": "100 g chicken breast + 100 g avocado (1 whole) + 70 g rice or potato + optional salsa (tomato, onion, garlic, green pepper, lemon; no oil or salt)",
+   "k": 415,
+   "p": 45,
+   "c": 28,
+   "f": 18,
+   "t": "c",
+   "o": {
+    "Carb": [
+     "Rice",
+     "Potato"
+    ]
+   },
+   "img": "burrito"
+  },
+  {
+   "m": "l",
+   "s": "Option Meals",
+   "n": "Kofta with Rice",
+   "i": "120 g cooked low-fat beef kofta or lean mince + 50 g cooked rice + 15 g tahini + veggies",
+   "k": 378,
+   "p": 35,
+   "c": 16,
+   "f": 18,
+   "t": "m",
+   "img": "kofta"
+  },
+  {
+   "m": "l",
+   "s": "Option Meals",
+   "n": "Salmon Poke Bowl",
+   "i": "100 g cooked salmon (or any protein) + 50 g white rice + 50 g edamame + 50 g carrot + 2 tbsp teriyaki + soy sauce / sriracha",
+   "k": 340,
+   "p": 35,
+   "c": 30,
+   "f": 8,
+   "t": "f",
+   "img": "poke"
+  },
+  {
+   "m": "l",
+   "s": "Option Meals",
+   "n": "Kebab with Veggies",
+   "i": "150 g restaurant kebab or 200 g frozen kebab (Al Zaeem) + unlimited salad + lemon + 50 g rice or potato",
+   "k": 380,
+   "p": 31,
+   "c": 31,
+   "f": 11,
+   "t": "m",
+   "img": "kebab"
+  },
+  {
+   "m": "l",
+   "s": "Option Meals",
+   "n": "Liver Stir-Fry",
+   "i": "100–150 g chicken or beef liver (or chicken breast / lean steak) + unlimited mixed veggies + 1–2 tbsp pomegranate molasses + 70 g cooked rice",
+   "k": 418,
+   "p": 41,
+   "c": 45,
+   "f": 7,
+   "t": "mc",
+   "o": {
+    "Protein": [
+     "Chicken liver",
+     "Beef liver",
+     "Chicken breast",
+     "Lean steak"
+    ]
+   },
+   "img": "friedrice"
+  },
+  {
+   "m": "l",
+   "s": "Option Meals",
+   "n": "Chicken Fajita Wrap",
+   "i": "1 tortilla (max 140 kcal) + 100 g grilled chicken strips + sautéed peppers & onions + 1 fat-free cheese slice (President) + 80 g low-fat yogurt with fajita spices + veggies",
+   "k": 382,
+   "p": 43,
+   "c": 28,
+   "f": 9,
+   "t": "cb",
+   "img": "shawarma"
+  },
+  {
+   "m": "l",
+   "s": "Option Meals",
+   "n": "Steak Fried Rice",
+   "i": "100 g cooked tenderloin + 80 g cooked rice + 1 fried egg + 30 g teriyaki + veggies + optional soy & sriracha",
+   "k": 412,
+   "p": 41,
+   "c": 28,
+   "f": 14,
+   "t": "me",
+   "img": "friedrice"
+  },
+  {
+   "m": "l",
+   "s": "Option Meals",
+   "n": "Chipotle-Style Bowl",
+   "i": "100 g chicken breast + 100 g guacamole (½ avocado, ½ tomato, onion, cilantro, lime, jalapeño) + 30 g white rice + 30 g black beans + 25 g corn",
+   "k": 402,
+   "p": 34,
+   "c": 25,
+   "f": 17,
+   "t": "c",
+   "x": "Can halve the guacamole and add 30 g light mozzarella or light feta.",
+   "img": "burrito"
+  },
+  {
+   "m": "l",
+   "s": "Option Meals",
+   "n": "Modern Greek Bowl",
+   "i": "150 g grilled chicken breast + 100 g roasted or boiled pumpkin + 50 g light feta + 5 g honey + olives + tomato + cucumber + parsley or mint",
+   "k": 391,
+   "p": 54,
+   "c": 13,
+   "f": 13,
+   "t": "cv",
+   "img": "greeksalad"
+  },
+  {
+   "m": "l",
+   "s": "Option Meals",
+   "n": "One-Pan Protein Lasagna",
+   "i": "2 lasagna sheets + 100 g sliced zucchini + 120 g low-fat cottage + 60 g liquid egg whites + 5 g parmesan + 40 g marinara + 20 g light mozzarella + Italian herbs, onion & garlic powder",
+   "k": 423,
+   "p": 31,
+   "c": 11,
+   "f": 15,
+   "t": "d",
+   "x": "Oven 180°C. Layer zucchini, marinara, sheet, cheese mix; repeat. Foil, 25 min. Add mozzarella, 5 min uncovered.",
+   "img": "lasagna"
+  },
+  {
+   "m": "d",
+   "s": "Portion Plate",
+   "n": "Build a Plate: Protein + Veggies",
+   "i": "130–150 g cooked protein + unlimited veggies (no carbs)",
+   "k": "~300",
+   "t": "cmfv",
+   "x": "Veggies: leafy greens, carrots, pumpkin, okra, cauliflower, tomato, onion, peppers.",
+   "o": {
+    "Protein": [
+     "Chicken breast",
+     "Steak / lean beef",
+     "Lean minced meat",
+     "Shrimp",
+     "Tuna",
+     "Fish"
+    ]
+   },
+   "img": "chickenveg"
+  },
+  {
+   "m": "d",
+   "s": "Light Protein",
+   "n": "Greek Yogurt, Honey & Berries",
+   "i": "2 small 0% Greek yogurts + 15 g honey + 100 g mixed berries",
+   "k": 314,
+   "p": 23,
+   "c": 43,
+   "f": 7,
+   "t": "sdq",
+   "img": "yogurt"
+  },
+  {
+   "m": "d",
+   "s": "Light Protein",
+   "n": "Protein Chips with Labneh",
+   "i": "Protein chips (Quest, Prolife…) + 80 g (⅓ container) KDD or Chtoura labneh",
+   "k": 295,
+   "p": 25,
+   "c": 35,
+   "f": 11,
+   "t": "qd",
+   "img": "labneh"
+  },
+  {
+   "m": "d",
+   "s": "Light Protein",
+   "n": "Protein Laban with Date",
+   "i": "1 Nada protein plain laban + 1 date",
+   "k": 278,
+   "p": 24,
+   "c": 30,
+   "f": 7,
+   "t": "qs",
+   "x": "With protein milk instead: no dates.",
+   "img": "yogurt"
+  },
+  {
+   "m": "d",
+   "s": "Light Protein",
+   "n": "Za'atar Crackers with Labneh",
+   "i": "50 g KDD za'atar protein crackers + 80 g (⅓ container) KDD or Chtoura labneh",
+   "k": 302,
+   "p": 26,
+   "c": 21,
+   "f": 12,
+   "t": "qd",
+   "img": "labneh"
+  },
+  {
+   "m": "d",
+   "s": "Light Protein",
+   "n": "Mix Cheese with Honey",
+   "i": "Nano protein wrap or 2 protein toast + 20 g light mozzarella + 20 g feta + 20 g gouda or brie + 5 g honey",
+   "k": 304,
+   "p": 23,
+   "c": 20,
+   "f": 17,
+   "t": "dbs",
+   "img": "cheese"
+  },
+  {
+   "m": "d",
+   "s": "Light Protein",
+   "n": "Burger Lettuce Wrap",
+   "i": "100 g lean burger (chicken or beef) in lettuce + 1 cheese slice + pickles + veggies + ketchup/mustard",
+   "k": 307,
+   "p": 37,
+   "c": 11,
+   "f": 14,
+   "t": "mc",
+   "o": {
+    "Patty": [
+     "Beef",
+     "Chicken"
+    ]
+   },
+   "img": "lettuceburger"
+  },
+  {
+   "m": "d",
+   "s": "Light Protein",
+   "n": "Kebab with Veggies",
+   "i": "150 g restaurant kebab or 200 g frozen (Al Zaeem) + unlimited salad + lemon",
+   "k": 314,
+   "p": 30,
+   "c": 17,
+   "f": 11,
+   "t": "mv",
+   "img": "kebab"
+  },
+  {
+   "m": "d",
+   "s": "Light Protein",
+   "n": "Minced Beef with Veggies",
+   "i": "100 g lean minced beef + 150 g marinara + mixed veggies",
+   "k": 298,
+   "p": 31,
+   "c": 23,
+   "f": 9,
+   "t": "mv",
+   "img": "mince"
+  },
+  {
+   "m": "d",
+   "s": "Light Protein",
+   "n": "Tuna with Avocado",
+   "i": "1 can tuna in water + ½ avocado (or 20 g any sauce, or 40 g light sauce) + veggies",
+   "k": 298,
+   "p": 31,
+   "c": 23,
+   "f": 9,
+   "t": "fq",
+   "img": "tunasalad"
+  },
+  {
+   "m": "d",
+   "s": "Light Protein",
+   "n": "Zucchini Noodles (Zoodles)",
+   "i": "150 g zucchini + 150 g shrimp or chicken + 1 cup marinara + herbs",
+   "k": 320,
+   "p": 32.5,
+   "c": 15,
+   "f": 8,
+   "t": "fcv",
+   "o": {
+    "Protein": [
+     "Shrimp",
+     "Chicken"
+    ]
+   },
+   "img": "zoodles"
+  },
+  {
+   "m": "d",
+   "s": "Light Protein",
+   "n": "Beef Strips with Peppers",
+   "i": "100 g cooked tenderloin or striploin (no fat) + 1 cup bell peppers + garlic + soy sauce + 50 g edamame",
+   "k": 276,
+   "p": 36,
+   "c": 12,
+   "f": 10,
+   "t": "m",
+   "img": "fajita"
+  },
+  {
+   "m": "d",
+   "s": "Light Protein",
+   "n": "Creamy Spinach Mushroom Chicken",
+   "i": "130 g cooked chicken breast + 50 g light cooking cream + 80 g mushrooms + garlic & onion + unlimited spinach",
+   "k": 306,
+   "p": 44,
+   "c": 6,
+   "f": 11,
+   "t": "c",
+   "img": "creamy"
+  },
+  {
+   "m": "d",
+   "s": "Protein Salads",
+   "n": "Arabic Salad with Halloumi",
+   "i": "Leafy greens + 100 g low-fat halloumi + 1 tsp za'atar (no oil) + 3 olives + 10 g pomegranate molasses",
+   "k": 310,
+   "p": 24,
+   "c": 11,
+   "f": 19,
+   "t": "dv",
+   "img": "greeksalad"
+  },
+  {
+   "m": "d",
+   "s": "Protein Salads",
+   "n": "Feta Pumpkin Salad",
+   "i": "Leafy greens + 100 g full-fat feta + 80 g pumpkin + 7 g almonds or nuts",
+   "k": 301,
+   "p": 20,
+   "c": 14,
+   "f": 18,
+   "t": "dv",
+   "img": "greeksalad"
+  },
+  {
+   "m": "d",
+   "s": "Protein Salads",
+   "n": "Edamame Protein Salad",
+   "i": "100 g chicken or shrimp + 1 cup salad greens + 80–90 g edamame + 30 g teriyaki + optional soy sauce",
+   "k": 307,
+   "p": 44,
+   "c": 14,
+   "f": 8,
+   "t": "cfv",
+   "o": {
+    "Protein": [
+     "Chicken",
+     "Shrimp"
+    ]
+   },
+   "img": "poke"
+  },
+  {
+   "m": "d",
+   "s": "Protein Salads",
+   "n": "Asian Protein Salad",
+   "i": "150 g chicken, shrimp or white fish + cucumber + veggies + 1 tbsp lemon + dill & parsley + 3 tbsp teriyaki",
+   "k": 320,
+   "p": 32.5,
+   "c": 15,
+   "f": 8,
+   "t": "cfv",
+   "o": {
+    "Protein": [
+     "Chicken",
+     "Shrimp",
+     "White fish"
+    ]
+   },
+   "img": "chxsalad"
+  },
+  {
+   "m": "d",
+   "s": "Protein Salads",
+   "n": "Southwest Steak Salad",
+   "i": "70 g cooked tenderloin (fat trimmed) + 50 g black beans + 50 g corn + 50 g avocado + any Callowfit dressing",
+   "k": 316,
+   "p": 27,
+   "c": 22,
+   "f": 15,
+   "t": "mv",
+   "img": "meatsalad"
+  },
+  {
+   "m": "d",
+   "s": "Protein Salads",
+   "n": "Caesar Salad",
+   "i": "100 g cooked chicken breast or shrimp + leafy greens & veggies + sauce: 150 g fat-free Greek yogurt + 1 tsp Dijon + 1 tbsp lemon + 1 garlic clove + 10 g parmesan",
+   "k": 312,
+   "p": 49,
+   "c": 10,
+   "f": 7,
+   "t": "cfv",
+   "o": {
+    "Protein": [
+     "Chicken",
+     "Shrimp"
+    ]
+   },
+   "img": "tunasalad"
+  },
+  {
+   "m": "d",
+   "s": "Protein Salads",
+   "n": "Fattoush / Tabbouleh + Shish Tawook",
+   "i": "Fattoush or tabbouleh from a Lebanese restaurant + unlimited shish tawook (no sauce, lemon or vinegar only)",
+   "k": 310,
+   "p": 24,
+   "c": 11,
+   "f": 19,
+   "t": "cvq",
+   "o": {
+    "Salad": [
+     "Fattoush",
+     "Tabbouleh"
+    ]
+   },
+   "img": "greeksalad"
+  },
+  {
+   "m": "d",
+   "s": "Protein Salads",
+   "n": "Big Mac Salad",
+   "i": "100 g cooked 95% lean burger or mince + no-carb salad (lettuce, tomato, cucumber, pickle, onion) + sauce: 30 g light mayo, 30 g 0% Greek yogurt, 1 tbsp mustard, 1 tbsp ketchup, 1 tsp white vinegar, ½ tsp each garlic powder, onion powder, paprika, 1 chopped pickle, salt & pepper",
+   "k": 315,
+   "p": 32,
+   "c": 14,
+   "f": 15,
+   "t": "mv",
+   "img": "meatsalad"
+  },
+  {
+   "m": "d",
+   "s": "Protein Soups",
+   "n": "Soup + Protein Side",
+   "i": "1 cup (230 g) homemade soup (no oil, spray only) + protein on the side",
+   "k": "~300",
+   "t": "vcf",
+   "x": "Protein side: 100 g chicken breast, or 100 g shrimp (10–12), or 1 can tuna in water, or 0% Greek yogurt.",
+   "o": {
+    "Soup": [
+     "Lentil",
+     "Zucchini",
+     "Pumpkin",
+     "Asparagus",
+     "Daqoos",
+     "Molokhia",
+     "Marag"
+    ],
+    "Side": [
+     "Chicken breast 100 g",
+     "Shrimp 100 g",
+     "Tuna can (water)",
+     "0% Greek yogurt"
+    ]
+   },
+   "img": "soup"
+  },
+  {
+   "m": "s",
+   "s": "Protein Snacks",
+   "n": "Protein drinking yogurt or protein milk",
+   "i": "Nada, Almarai, Nadec – any flavour",
+   "k": "≤250",
+   "t": "sq",
+   "img": "bar"
+  },
+  {
+   "m": "s",
+   "s": "Protein Snacks",
+   "n": "Petra protein ice cream",
+   "i": "Bar + cup",
+   "k": "≤250",
+   "t": "sq",
+   "img": "bar"
+  },
+  {
+   "m": "s",
+   "s": "Protein Snacks",
+   "n": "Protein bar",
+   "i": "Grenade, Quest, etc.",
+   "k": "≤250",
+   "t": "sq",
+   "img": "bar"
+  },
+  {
+   "m": "s",
+   "s": "Protein Snacks",
+   "n": "Light Whey ice cream",
+   "i": "1 serving",
+   "k": "≤250",
+   "t": "sq",
+   "img": "bar"
+  },
+  {
+   "m": "s",
+   "s": "Protein Snacks",
+   "n": "Protein chips",
+   "i": "Prolife, Quest",
+   "k": "≤250",
+   "t": "q",
+   "img": "bar"
+  },
+  {
+   "m": "s",
+   "s": "Protein Snacks",
+   "n": "2 small 0% Greek yogurts (360 g)",
+   "i": "+ 15 g honey or 100 g berries or 10 g granola",
+   "k": "≤250",
+   "t": "sdq",
+   "o": {
+    "Topping": [
+     "15 g honey",
+     "100 g berries",
+     "10 g granola"
+    ]
+   },
+   "img": "bar"
+  },
+  {
+   "m": "s",
+   "s": "Low-Carb Protein",
+   "n": "5 Catalina Crunch cookies",
+   "i": "",
+   "k": "≤250",
+   "t": "sq",
+   "img": "cookies"
+  },
+  {
+   "m": "s",
+   "s": "Low-Carb Protein",
+   "n": "2 Keto Wise bars",
+   "i": "",
+   "k": "≤250",
+   "t": "sq",
+   "img": "cookies"
+  },
+  {
+   "m": "s",
+   "s": "Low-Carb Protein",
+   "n": "Keto cereal + nut butter",
+   "i": "40 g keto cereal + 20 g nut/seed butter",
+   "k": "≤250",
+   "t": "s",
+   "img": "cookies"
+  },
+  {
+   "m": "s",
+   "s": "Low-Carb Protein",
+   "n": "Keto granola + nut butter",
+   "i": "30 g keto granola + 15 g nut/seed butter",
+   "k": "≤250",
+   "t": "s",
+   "img": "cookies"
+  },
+  {
+   "m": "s",
+   "s": "Low-Carb Protein",
+   "n": "Greek yogurt + nut butter",
+   "i": "1 small fat-free Greek yogurt + 20 g nut/seed butter",
+   "k": "≤250",
+   "t": "sd",
+   "img": "cookies"
+  },
+  {
+   "m": "s",
+   "s": "Low-Carb Protein",
+   "n": "Keto bread + keto Nutella",
+   "i": "1 Salute keto bread (Sultan Center) + 30 g keto Nutella",
+   "k": "≤250",
+   "t": "sb",
+   "img": "cookies"
+  },
+  {
+   "m": "s",
+   "s": "Fruits",
+   "n": "2 bananas",
+   "i": "",
+   "k": "≤250",
+   "t": "sq",
+   "img": "fruit"
+  },
+  {
+   "m": "s",
+   "s": "Fruits",
+   "n": "6 dates",
+   "i": "or 3 dates stuffed with nut butter",
+   "k": "≤250",
+   "t": "sq",
+   "img": "fruit"
+  },
+  {
+   "m": "s",
+   "s": "Fruits",
+   "n": "2 apples",
+   "i": "",
+   "k": "≤250",
+   "t": "sq",
+   "img": "fruit"
+  },
+  {
+   "m": "s",
+   "s": "Fruits",
+   "n": "Mango",
+   "i": "1 large or 2 small (~415 g)",
+   "k": "≤250",
+   "t": "s",
+   "img": "fruit"
+  },
+  {
+   "m": "s",
+   "s": "Fruits",
+   "n": "¼ watermelon",
+   "i": "~830 g",
+   "k": "≤250",
+   "t": "sv",
+   "img": "fruit"
+  },
+  {
+   "m": "s",
+   "s": "Fruits",
+   "n": "4 peaches",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "fruit"
+  },
+  {
+   "m": "s",
+   "s": "Fruits",
+   "n": "3 oranges",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "fruit"
+  },
+  {
+   "m": "s",
+   "s": "Fruits",
+   "n": "½ pineapple",
+   "i": "~500 g",
+   "k": "≤250",
+   "t": "s",
+   "img": "fruit"
+  },
+  {
+   "m": "s",
+   "s": "Fruits",
+   "n": "6 kiwis",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "fruit"
+  },
+  {
+   "m": "s",
+   "s": "Fruits",
+   "n": "Berries, grapes or passion fruit",
+   "i": "450 g",
+   "k": "≤250",
+   "t": "sv",
+   "img": "fruit"
+  },
+  {
+   "m": "s",
+   "s": "Fruits",
+   "n": "6 figs",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "fruit"
+  },
+  {
+   "m": "s",
+   "s": "Fruits",
+   "n": "1½ pomegranates",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "fruit"
+  },
+  {
+   "m": "s",
+   "s": "Fruits",
+   "n": "1 papaya",
+   "i": "~500 g",
+   "k": "≤250",
+   "t": "s",
+   "img": "fruit"
+  },
+  {
+   "m": "s",
+   "s": "Fruits",
+   "n": "1 dragon fruit",
+   "i": "~400 g",
+   "k": "≤250",
+   "t": "s",
+   "img": "fruit"
+  },
+  {
+   "m": "s",
+   "s": "Fruits",
+   "n": "4 nectarines",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "fruit"
+  },
+  {
+   "m": "s",
+   "s": "Legumes",
+   "n": "Corn",
+   "i": "300 g",
+   "k": "≤250",
+   "t": "v",
+   "img": "legumes"
+  },
+  {
+   "m": "s",
+   "s": "Legumes",
+   "n": "Chickpeas",
+   "i": "150 g",
+   "k": "≤250",
+   "t": "v",
+   "img": "legumes"
+  },
+  {
+   "m": "s",
+   "s": "Legumes",
+   "n": "Fava beans (baqilla)",
+   "i": "350 g",
+   "k": "≤250",
+   "t": "v",
+   "img": "legumes"
+  },
+  {
+   "m": "s",
+   "s": "Legumes",
+   "n": "Lupini beans (termis)",
+   "i": "200 g",
+   "k": "≤250",
+   "t": "v",
+   "img": "legumes"
+  },
+  {
+   "m": "s",
+   "s": "Legumes",
+   "n": "Edamame",
+   "i": "180 g",
+   "k": "≤250",
+   "t": "v",
+   "img": "legumes"
+  },
+  {
+   "m": "s",
+   "s": "Nuts & Seeds",
+   "n": "Sunflower seeds",
+   "i": "40 g",
+   "k": "≤250",
+   "t": "q",
+   "img": "nuts"
+  },
+  {
+   "m": "s",
+   "s": "Nuts & Seeds",
+   "n": "Pumpkin seeds",
+   "i": "55 g",
+   "k": "≤250",
+   "t": "q",
+   "img": "nuts"
+  },
+  {
+   "m": "s",
+   "s": "Nuts & Seeds",
+   "n": "Mixed nuts",
+   "i": "42 g",
+   "k": "≤250",
+   "t": "q",
+   "img": "nuts"
+  },
+  {
+   "m": "s",
+   "s": "Nuts & Seeds",
+   "n": "Chestnuts",
+   "i": "200 g",
+   "k": "≤250",
+   "t": "q",
+   "img": "nuts"
+  },
+  {
+   "m": "s",
+   "s": "Nuts & Seeds",
+   "n": "Almonds",
+   "i": "32 g",
+   "k": "≤250",
+   "t": "q",
+   "img": "nuts"
+  },
+  {
+   "m": "s",
+   "s": "Nuts & Seeds",
+   "n": "Cashews",
+   "i": "35 g",
+   "k": "≤250",
+   "t": "q",
+   "img": "nuts"
+  },
+  {
+   "m": "s",
+   "s": "Nuts & Seeds",
+   "n": "Walnuts",
+   "i": "30 g",
+   "k": "≤250",
+   "t": "q",
+   "img": "nuts"
+  },
+  {
+   "m": "s",
+   "s": "Nuts & Seeds",
+   "n": "Pistachios (shelled)",
+   "i": "32 g",
+   "k": "≤250",
+   "t": "q",
+   "img": "nuts"
+  },
+  {
+   "m": "s",
+   "s": "Nuts & Seeds",
+   "n": "Macadamia",
+   "i": "36 g",
+   "k": "≤250",
+   "t": "q",
+   "img": "nuts"
+  },
+  {
+   "m": "s",
+   "s": "Nuts & Seeds",
+   "n": "Hazelnuts",
+   "i": "34 g",
+   "k": "≤250",
+   "t": "q",
+   "img": "nuts"
+  },
+  {
+   "m": "s",
+   "s": "Nuts & Seeds",
+   "n": "Pecans",
+   "i": "35 g",
+   "k": "≤250",
+   "t": "q",
+   "img": "nuts"
+  },
+  {
+   "m": "s",
+   "s": "Desserts",
+   "n": "Maltesers",
+   "i": "1 pack",
+   "k": "≤250",
+   "t": "s",
+   "img": "choc"
+  },
+  {
+   "m": "s",
+   "s": "Desserts",
+   "n": "Kit Kat",
+   "i": "4 fingers",
+   "k": "≤250",
+   "t": "s",
+   "img": "choc"
+  },
+  {
+   "m": "s",
+   "s": "Desserts",
+   "n": "2 KDD ice cream sandwiches",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "choc"
+  },
+  {
+   "m": "s",
+   "s": "Desserts",
+   "n": "Milk chocolate drink",
+   "i": "250 ml",
+   "k": "≤250",
+   "t": "s",
+   "img": "choc"
+  },
+  {
+   "m": "s",
+   "s": "Desserts",
+   "n": "Bounty bar",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "choc"
+  },
+  {
+   "m": "s",
+   "s": "Desserts",
+   "n": "Medium Baskin Robbins or Pick ice cream",
+   "i": "No toppings",
+   "k": "≤250",
+   "t": "s",
+   "img": "choc"
+  },
+  {
+   "m": "s",
+   "s": "Savory",
+   "n": "Rice cakes + peanut butter",
+   "i": "2 rice cakes + 20 g peanut/nut butter + ½ banana or 100 g berries",
+   "k": "≤250",
+   "t": "sq",
+   "img": "popcorn"
+  },
+  {
+   "m": "s",
+   "s": "Savory",
+   "n": "Labneh za'atar toast",
+   "i": "2 toast or 70 g sourdough + 2 tbsp labneh + 1 tbsp za'atar (no oil)",
+   "k": "≤250",
+   "t": "db",
+   "img": "popcorn"
+  },
+  {
+   "m": "s",
+   "s": "Savory",
+   "n": "Protein toast + spread",
+   "i": "2 protein toast + 15 g Nutella / Lotus / Ovomaltine + 50 g berries",
+   "k": "≤250",
+   "t": "sb",
+   "img": "popcorn"
+  },
+  {
+   "m": "s",
+   "s": "Savory",
+   "n": "Microwave popcorn",
+   "i": "½ large bag (butter or salt)",
+   "k": "≤250",
+   "t": "q",
+   "img": "popcorn"
+  },
+  {
+   "m": "s",
+   "s": "Arabic Desserts",
+   "n": "3 sab al-qafsha",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "baklava"
+  },
+  {
+   "m": "s",
+   "s": "Arabic Desserts",
+   "n": "3 luqaimat",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "baklava"
+  },
+  {
+   "m": "s",
+   "s": "Arabic Desserts",
+   "n": "½ cup umm ali",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "baklava"
+  },
+  {
+   "m": "s",
+   "s": "Arabic Desserts",
+   "n": "3 balah el-sham",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "baklava"
+  },
+  {
+   "m": "s",
+   "s": "Arabic Desserts",
+   "n": "1 piece kunafa",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "baklava"
+  },
+  {
+   "m": "s",
+   "s": "Arabic Desserts",
+   "n": "2 maamoul",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "baklava"
+  },
+  {
+   "m": "s",
+   "s": "Arabic Desserts",
+   "n": "1 square basbousa",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "baklava"
+  },
+  {
+   "m": "s",
+   "s": "Arabic Desserts",
+   "n": "1 cup mahalabiya",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "baklava"
+  },
+  {
+   "m": "s",
+   "s": "Arabic Desserts",
+   "n": "1 large warbat",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "baklava"
+  },
+  {
+   "m": "s",
+   "s": "Arabic Desserts",
+   "n": "3 zalabiya",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "baklava"
+  },
+  {
+   "m": "s",
+   "s": "Arabic Desserts",
+   "n": "4 ghraybeh",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "baklava"
+  },
+  {
+   "m": "s",
+   "s": "Arabic Desserts",
+   "n": "2 darabeel",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "baklava"
+  },
+  {
+   "m": "s",
+   "s": "Arabic Desserts",
+   "n": "3 baklava pieces",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "baklava"
+  },
+  {
+   "m": "s",
+   "s": "Arabic Desserts",
+   "n": "1 piece northern cake",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "baklava"
+  },
+  {
+   "m": "s",
+   "s": "Arabic Desserts",
+   "n": "1 large qatayef",
+   "i": "",
+   "k": "≤250",
+   "t": "s",
+   "img": "baklava"
+  }
+ ]
+}
